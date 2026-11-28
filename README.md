@@ -35,6 +35,7 @@ CMU 2026 秋季新课 [11-768 AI Agents](https://cmu-agents.com)（Graham Neubig
 | 19 | 搜索和评判模型：多生成几个，再挑出最好的 | [课件](./l19-search-critics/) | [PDF](./l19-search-critics/l19-幻灯片.pdf) | B 站 / 视频号 / 抖音 / 小红书：竹二木SI |
 | 20 | 树搜索：边走边分叉，把没希望的枝剪掉 | [课件](./l20-tree-search/) | [PDF](./l20-tree-search/l20-幻灯片.pdf) | B 站 / 视频号 / 抖音 / 小红书：竹二木SI |
 | 21 | 怎么信任你的 AI agent：从跑分到可靠 | [课件](./l21-trust-agents/) | [PDF](./l21-trust-agents/l21-幻灯片.pdf) | B 站 / 视频号 / 抖音 / 小红书：竹二木SI |
+| 22 | 结课总串讲：彻底搞懂 AI Agent，21 讲精华一次讲完 | [课件](./l22-agents-panorama/) | [PDF](./l22-agents-panorama/l22-幻灯片.pdf) | B 站 / 视频号 / 抖音 / 小红书：竹二木SI |
 
 ## 短视频切片对应的幻灯片页
 
